@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c28kxyhhcn5m8"
+path="res://.godot/imported/Pokemon RubySapphireEmerald- Littleroot Town.mp3-574b9c1b8d41d53a3185e6ece11471e7.mp3str"
+
+[deps]
+
+source_file="res://assets/MUSIC/Pokemon RubySapphireEmerald- Littleroot Town.mp3"
+dest_files=["res://.godot/imported/Pokemon RubySapphireEmerald- Littleroot Town.mp3-574b9c1b8d41d53a3185e6ece11471e7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
