@@ -12,4 +12,4 @@ scale = Vector2(0.665109, 0.7057143)
 texture = ExtResource("1_shs4y")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1332483839]
-polygon = PackedVector2Array(31, -109, 5, -119, -137, -74, -139, -2, -152, 14, -150, 33, -93, 42, 42, -2, 42, -22, 32, -36)
+polygon = PackedVector2Array(18, -104, 5, -119, -137, -74, -141, -1, -149, 12, -150, 33, -93, 42, 34, -2, 31, -21, 23, -35)

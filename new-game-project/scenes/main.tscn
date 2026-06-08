@@ -29,4 +29,5 @@ process_mode = 2
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=333471211]
 stream = ExtResource("7_o6xl0")
+volume_db = -7.0
 autoplay = true
