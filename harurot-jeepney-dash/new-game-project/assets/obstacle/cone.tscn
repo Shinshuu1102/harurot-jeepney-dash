@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://da0nyguacrfjf"]
+
+[ext_resource type="Texture2D" uid="uid://bc72lth4ly5br" path="res://assets/obstacle/OBSTACLES1.png" id="1_y4nga"]
+
+[node name="cone" type="Area2D" unique_id=1842317392]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=35564477]
+texture_filter = 1
+position = Vector2(-18, -13.000006)
+scale = Vector2(0.67110264, 0.7536874)
+texture = ExtResource("1_y4nga")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1262439175]
+position = Vector2(156, -148)
+polygon = PackedVector2Array(-190, 29, -213, 131, -222, 166, -251, 179, -251, 196, -193, 226, -169, 225, -117, 195, -114, 180, -143, 164, -156, 115, -172, 30)
