@@ -7,9 +7,9 @@ metadata/_edit_group_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1355673341]
 texture_filter = 1
-position = Vector2(-46.750004, -44.499996)
-scale = Vector2(0.7087227, 0.74571425)
+position = Vector2(-53.750004, -51.49999)
+scale = Vector2(0.665109, 0.7057143)
 texture = ExtResource("1_shs4y")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1332483839]
-polygon = PackedVector2Array(43, -103, 23, -120, -134, -69, -137, 15, -152, 29, -151, 46, -90, 56, 61, 8, 48, -13, 46, -30)
+polygon = PackedVector2Array(31, -109, 5, -119, -137, -74, -139, -2, -152, 14, -150, 33, -93, 42, 42, -2, 42, -22, 32, -36)
