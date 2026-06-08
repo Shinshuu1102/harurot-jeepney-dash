@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dtrw2e20j0gjn" path="res://scenes/hud.tscn" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://lbbvjxnebsga" path="res://scenes/game_over.tscn" id="6_tefeu"]
 [ext_resource type="AudioStream" uid="uid://d0isi6h5utejx" path="res://assets/MUSIC/EMERGENCY BUDOTS 2023 - BUDOTS VIRAL REMIX - DJ JOHNREY DISCO REMIX.mp3" id="7_o6xl0"]
+[ext_resource type="AudioStream" uid="uid://cvjpb8bien8ny" path="res://assets/MUSIC/tagalog-_-akin-na-lisensya-mo!-made-with-Voicemod.mp3" id="8_tipki"]
 
 [node name="Main" type="Node" unique_id=1678269497]
 script = ExtResource("1_jyhfs")
@@ -31,3 +32,6 @@ process_mode = 2
 stream = ExtResource("7_o6xl0")
 volume_db = -7.0
 autoplay = true
+
+[node name="GameOverMusic" type="AudioStreamPlayer" parent="." unique_id=478867111]
+stream = ExtResource("8_tipki")

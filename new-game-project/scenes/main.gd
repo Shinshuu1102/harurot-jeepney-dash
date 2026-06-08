@@ -24,11 +24,13 @@ var game_running : bool
 var last_obs
 
 func _ready() :
+	$GameOverMusic.process_mode = Node.PROCESS_MODE_ALWAYS
 	screen_size = get_window().size
 	ground_height = $Ground.get_node("Sprite2D").texture.get_height()
 	$GameOver.get_node("Button").pressed.connect(new_game)
 	new_game()
 	$Music.play()
+	$GameOverMusic.stop()
 
 func new_game():
 	#reset variables
@@ -130,6 +132,7 @@ func adjust_difficulty():
 		
 func game_over():
 	$Music.stop()
+	$GameOverMusic.play()
 	check_high_score()
 	get_tree().paused = true
 	game_running = false
