@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://155xx7s6y6ta"]
+
+[ext_resource type="Script" uid="uid://ck0se0p53kx0l" path="res://scenes/main.gd" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cjmsxlfrbv1u2" path="res://scenes/bg.tscn" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cu07t58c85orw" path="res://scenes/ground.tscn" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cl30os22dak10" path="res://scenes/jeepney.tscn" id="3_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://dtrw2e20j0gjn" path="res://scenes/hud.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://lbbvjxnebsga" path="res://scenes/game_over.tscn" id="6_tefeu"]
+[ext_resource type="AudioStream" uid="uid://bou8uvjbvklys" path="res://assets/MUSIC/EMERGENCY BUDOTS 2023 - BUDOTS VIRAL REMIX - DJ JOHNREY DISCO REMIX.ogg" id="7_o6xl0"]
+
+[node name="Main" type="Node" unique_id=1678269497]
+script = ExtResource("1_jyhfs")
+
+[node name="Bg" parent="." unique_id=591084708 instance=ExtResource("1_sugp2")]
+
+[node name="Ground" parent="." unique_id=282233790 instance=ExtResource("2_jyhfs")]
+position = Vector2(-3, 431)
+
+[node name="Jeepney" parent="." unique_id=693691343 instance=ExtResource("3_tbgi4")]
+position = Vector2(224, 880)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=243367270]
+position = Vector2(952, 544)
+
+[node name="HUD" parent="." unique_id=1684000934 instance=ExtResource("5_tbgi4")]
+
+[node name="GameOver" parent="." unique_id=999034939 instance=ExtResource("6_tefeu")]
+process_mode = 2
+
+[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=15994314]
+stream = ExtResource("7_o6xl0")
+parameters/looping = true
